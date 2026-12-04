@@ -1176,3 +1176,28 @@ h2 {font-weight: 400}
 
 
 
+
+.grid1 .right h6 {
+	font-size: 15px;
+	letter-spacing: -0.3px;
+	line-height: 1.75;
+}
+
+section.greeting .w3-content {
+	max-width: 1140px;
+}
+
+section.greeting h6 {
+	font-size: 26px;
+	line-height: 1.75;
+	letter-spacing: -0.3px;
+	padding: 40px 20px;
+}
+
+@media (max-width:993px){
+	section.greeting h6 {
+		font-size: 18px;
+		line-height: 1.65;
+		padding: 16px 8px;
+	}
+}
