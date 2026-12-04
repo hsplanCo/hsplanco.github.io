@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>(주)에이치에스플랜(HSPLAN) - 지역재생 전문기업, 지역개발 및 도시재생, 브랜딩, 지역역량강화</title>
+<meta charset="UTF-8">
+<meta name="keywords" content = "(주)에이치에스플랜, HSPLAN, 지역개발, 지역역량강화, 브랜딩, 도시재생, Space Planning, Branding, Consulting">
+<meta name="description" content = "(주)에이치에스플랜은 각 분야의 경계를 유기적으로 넘나드는 지역재생 전문기업이며 다수의 프로젝트 수행 경험을 바탕으로 도시설계, 브랜드디자인, 그리고 주민역량강화까지 지역의 고유의 가치를 살리고 개발해 하나의 연결고리로 상생발전 방안을 제시하고 있습니다.">
+<meta name="author" content = "(주)에이치에스플랜">
+<meta name="publisher" content = "HSPLAN">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="w3.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@200;300;400;500;600&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,500;1,600&family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;1,8..144,400;1,8..144,500;1,8..144,600&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+<style>
+h3 {letter-spacing: 1px; font-family: "Poppins", sans-serif; font-weight: 600}
+h1{font-family: "Work Sans", sans-serif; font-weight: 400;}
+.w3-bar, a, button, h5{font-family: "Work Sans", sans-serif; font-weight: 400;}
+h4 {font-family: "Work Sans", sans-serif;
+    text-align: left;
+    font-size: 30px;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 200,
+  'GRAD' 300,
+  'opsz' 48;
+
+  font-size: 50px;
+}
+
+.w3-top .material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 300,
+  'opsz' 48;
+}
+
+
+</style>
+<script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+<script type="text/javascript">
+$(document).ready(function(){
+
+  $("#arrow").click(function() {
+
+    $('html, body').animate({
+        scrollTop: $("#grid1").offset().top
+    }, 0);
+  });
+});
+
+$(document).ready(function(){
+  $( ".discover" ).click(function() {
+    var x = $(window).scrollTop();
+     $('html, body').animate({ scrollTop: x + $(window).height() }) 
+  });
+
+});
+
+window.onscroll = function() {navFunction()};
+const navitemColor = [0, 0];
+
+function navFunction() {
+
+  if (document.body.scrollTop > window.innerHeight|| document.documentElement.scrollTop > window.innerHeight) {
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgb(255, 255, 255, 1)"
+    document.getElementById("logoimg").style.filter = "none"
+    document.getElementsByClassName("menu")[0].style.color = "black"
+
+    for (i = 0; i < 4; i++) {
+      document.getElementsByClassName("navitem")[i].style.color = "rgb(0, 0, 0)"
+    }
+
+  } else {
+
+
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgba(0, 0, 0, 0)"
+    document.getElementById("logoimg").style.filter = "brightness(0) invert(1)"
+    document.getElementsByClassName("menu")[0].style.color = "white"
+
+    for (i = 0; i < 4; i++) {
+      document.getElementsByClassName("navitem")[i].style.color = "rgb(255, 255, 255)"
+    }
+
+  }
+}
+
+
+function myFunction() {
+  var x = document.getElementById("navSM");
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+  const bg = document.querySelector("div.w3-top > div");
+  const logoimg = bg.childNodes.item(3).querySelector("img");
+  bg.classList.toggle("makewhite");
+  logoimg.classList.toggle("logofilter");
+  bg.querySelector("a").classList.toggle("w3-text-black");
+
+}
+
+
+</script>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-left-align w3-medium">
+    <a class="menu w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-large" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><span class="material-symbols-outlined" style="font-size: 24px;">menu</span></a>
+    <a href="index.html" class="w3-bar-item" title="main"><img id="logoimg" src="images/logo.svg" alt="(주)에이치에스플랜"></a>
+    <a href="contact.html" class="w3-bar-item w3-hide-small navitem w3-right" title="contact"><h5>Contact</h5></a>
+    <a href="work.html" class="w3-bar-item w3-hide-small navitem w3-right" title="work"><h5>Work</h5></a>
+    <a href="about.html" class="w3-bar-item w3-hide-small navitem w3-right" title="about"><h5>About</h5></a>
+  </div>
+
+  <!-- Navbar on small screens -->
+  <div id="navSM" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-medium">
+
+    <a href="about.html" class="w3-bar-item w3-button w3-padding-large">About</a>
+    <a href="work.html" class="w3-bar-item w3-button w3-padding-large">Work</a>
+    <a href="contact.html" class="w3-bar-item w3-button w3-padding-large">Contact</a>
+  </div>
+</div>
+
+
+<!-- Header -->
+<header class="w3-center w3-text-white index" style="width: 100vw; height:100vh;">
+  <video class="background_v" autoplay muted loop style="width:100vw; height: 100vh;">
+        <source src="images/clip00.mp4" type="video/mp4">
+  </video>
+  <div class="main">
+      <h1>We are a space planning and brand experience agency to breathe life into local communities</h1>
+      <div class="movdown">
+        <h5>DISCOVER</h5>
+        <span class="material-symbols-outlined w3-button discover" style="border: solid 1.5px; border-radius: 60px; padding: 20px;">south</span>
+      </div>
+  </div>
+</header>
+
+
+<!-- First Grid -->
+<section id="grid1" class="grid1 w3-container w3-text-white" style="padding-top: 10%; padding-bottom: 0px; height:670px;">
+  <div class="w3-auto">
+    <h3 class="w3-padding-8 w3-margin-top w3-medium">ABOUT HSPLAN</h3>
+    <div class="w3-half left">
+      <h2 class="margin-right" >사람을 위한, 그리고 생기있는 Lifestyle을 담은 공간을 기획합니다.</h2>
+    </div>
+    <div class="w3-half right" style="overflow: hidden;">
+    <h6 class="w3-padding-8 margin-right">(주)에이치에스플랜은 각 분야의 경계를 유기적으로 넘나드는 지역재생 전문기업입니다. 다수의 프로젝트 수행 경험을 바탕으로 도시설계, 브랜드디자인, 그리고 주민역량강화까지 지역의 고유의 가치를 살리고 개발해 하나의 연결고리로 상생발전 방안을 제시합니다.</h6>
+    <a href="about.html" class="w3-button w3-padding-large w3-margin-top w3-black w3-medium w3-hover-theme-d1" title="about"><span class="material-symbols-outlined w3-button" style="padding: 0 10px 0 0; font-size: 36px;">trending_flat</span>Learn More</a>
+
+  </div>
+  </div>
+  
+</section>
+
+<!-- Second Grid / Gallery-->
+<section class="grid2" style="margin-top: -120px; padding-bottom: 5%;">
+  <div class="w3-auto">
+    <div class="w3-col m8 l8">
+      <div class="image-fill">
+        <img class="image-hover" src="images/mgp0.png" alt="마검포">
+      </div>
+    </div>
+    <div class="w3-col m4 l4">
+      <div class="image-fill">
+        <img class="image-hover" src="images/sld2.jpg" alt="실리도">
+      </div>
+    </div>
+    <div class="w3-col m4 l4">
+      <div class="image-fill">
+        <img class="image-hover" src="images/hd0.png" alt="호도">
+      </div>
+      <div class="image-fill">
+        <img class="image-hover" src="images/gwd0.png" alt="간월도">
+      </div>
+    </div>
+    <div class="w3-col m8 l8 mainpic">
+      <div class="image-fill">
+        <img class="image-hover" src="images/yj0.png" alt="영진항">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+<section class="grid2 w3-row-padding w3-container" style="padding-top: 160px;">
+  <div class="w3-content">
+    <h3 class="w3-medium w3-text-theme-d1 w3-center">OUR DESIGN PHILOSOPHY</h3>
+    <h1 class="w3-padding-16 w3-margin-top w3-xxxlarge w3-center" style="line-height: 1.3em">Holistic & Sustainable Design Approach</h1>
+    <h6 class="w3-padding-8 w3-center">(주)에이치에스플랜은 시대적, 사회적, 세대적 변화의 흐름에 맞춰 더 나은 환경과 삶의 행복지수 향상을 위해 논리적이고 크리에이티브한 도시 재생 설계 경험을 제공합니다. 도시공간과 브랜드 디자인, 지역 역량강화 등을 분리하는 것이 아닌 연결고리로 이어서 전반적인 하나의 도시재생 프로젝트를 통한 지역의 지속가능한 발전을 목표로 합니다.</h6>
+  </div>
+    <div class="image-group"></div>
+      <div class="image-fill">
+        <img class="image-hover" src="images/th1.png">
+      </div>
+      <div class="image-fill">
+        <img class="image-hover" src="images/mgp3.jpeg">
+      </div>
+      <div class="image-fill">
+        <img class="image-hover" src="images/Yeongjin_poster_3.jpg">
+      </div>
+    </div>
+</section>
+-->
+
+<!-- Third Grid -->
+<section class="grid3 w3-row-padding w3-container">
+  <div class="w3-auto" style="padding-top: 8%;">
+      <h3 class="w3-margin-bottom w3-medium w3-center w3-text-theme-d1" style="padding: 20px 0">CAPABILITIES</h3>
+      <div class="w3-col l4 w3-center">
+        <div class="w3-container w3-black cap1">
+          <span class="material-symbols-outlined icons">domain_add</span>
+          <h4>Space Planning</h4>
+          <p>지역개발, 도시재생 및 건축계획 프로젝트를 진행합니다.</p>
+          <a href="work.html" class="w3-button w3-medium w3-left" style="padding: 0" title="work_planning"><span class="material-symbols-outlined w3-button" style="padding: 0 10px 0 0; font-size: 36px;">trending_flat</span>view more</a>
+        </div>
+      </div>
+      <div class="w3-col l4 w3-center">
+        <div class="w3-container w3-black cap2">
+          <span class="material-symbols-outlined icons">design_services</span>
+          <h4>Branding</h4>
+          <p>종합디자인 및 지역 홍보마켓팅과 지역특화상품개발 프로젝트를 진행합니다. </p>
+          <a href="work.html" class="w3-button w3-medium w3-left" style="padding: 0" title="work_Branding"><span class="material-symbols-outlined w3-button" style="padding: 0 10px 0 0; font-size: 36px;">trending_flat</span>view more</a>
+        </div>
+      </div>
+      <div class="w3-col l4 w3-center">
+        <div class="w3-container w3-black cap3">
+          <span class="material-symbols-outlined icons">diversity_3</span>
+          <h4>Consulting</h4>
+          <p>지역역량강화사업  공동체활성화, 문화관광 프로젝트 등을 진행합니다.</p>
+          <a href="work.html" class="w3-button w3-medium w3-left" style="padding: 0" title="consulting"><span class="material-symbols-outlined w3-button" style="padding: 0 10px 0 0; font-size: 36px;">trending_flat</span>view more</a>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section class="greeting w3-container w3-center">
+  <div class="w3-content w3-padding-large">
+    <h6 class="w3-margin w3-text-white w3-center">(주)에이치에스플랜은 그동안 쌓아온 기술을 바탕으로 공간을 기획하는 전문기업입니다. 우리의 힘은 지역민의 격려와 응원이며, 우리의 보답은 믿음과 신뢰입니다. 이를 지키는 올바른 기업으로 함께 하겠습니다.</h6>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="w3-black w3-center w3-container">  
+  <div class="w3-auto w3-left-align">
+    <div class="w3-col s12 m4 l2 footerLogo">
+      <a href="index.html" class="logoimg"><img src="images/logo.svg" alt="(주)에이치에스플랜"></a>
+    </div>
+
+    <div class="w3-col s6 m4 l3 kangwon">
+        <p class="location">강원본사</p>
+        <p>강원도 강릉시 연곡면 연주로 10 4층</p>
+        <p>033-661-8864 | 033-661-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s6 m4 l3 seoul">
+        <p class="location">서울사무실</p>
+        <p>서울시 서초구 신반포로 313, 고암빌딩 4층</p>
+        <p>02-582-8862 | 02-582-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s12 m8 l4 footerNav">
+      <div class="w3-bar">
+        <a href="about.html" class="w3-bar-item w3-medium">About</a>
+        <a href="work.html" class="w3-bar-item w3-medium">Work</a>
+        <a href="contact.html" class="w3-bar-item w3-medium">Contact</a>
+      </div>
+      <p class="w3-small">Copyright ⓒ HSPLAN. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>(주)에이치에스플랜(HSPLAN) - 지역재생 전문기업, 지역개발 및 도시재생, 브랜딩, 지역역량강화</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../w3.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@200;300;400;500;600&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,500;1,600&family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;1,8..144,400;1,8..144,500;1,8..144,600&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+<style>
+h1{font-weight: 500};
+h2{font-weight: 800}
+h3 {letter-spacing: 1px; font-family: "Poppins", sans-serif; font-weight: 600}
+.w3-bar, h5, a, button{font-family: "Work Sans", sans-serif; font-weight: 400}
+h4 {font-family: "Work Sans", sans-serif;
+    text-align: left;
+    font-size: 30px;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 300,
+  'opsz' 48;
+}
+</style>
+
+<script type="text/javascript">
+
+
+window.onscroll = function() {navFunction()};
+const navitemColor = [0, 0];
+
+function navFunction() {
+
+  if (document.body.scrollTop > 40|| document.documentElement.scrollTop > 40) {
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgb(255, 255, 255, 1)"
+
+  } else {
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgba(0, 0, 0, 0)"
+  }
+}
+
+
+function myFunction() {
+  var x = document.getElementById("navSM");
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+  const bg = document.querySelector("div.w3-top > div");
+  const logoimg = bg.childNodes.item(3).querySelector("img");
+  bg.classList.toggle("makewhite");
+  logoimg.classList.toggle("logofilter");
+  bg.querySelector("a").classList.toggle("w3-text-black");
+
+}
+
+</script>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-left-align w3-medium">
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-large" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><span class="material-symbols-outlined" style="font-size: 24px;">menu</span></a>
+    <a href="../index.html" class="w3-bar-item"><img id="logoimg" style="filter: none;"src="../images/logo.svg"></a>
+    <a href="../contact.html" class="w3-bar-item w3-hide-small w3-right"><h5>Contact</h5></a>
+    <a href="../work.html" class="w3-bar-item w3-hide-small w3-right"><h5>Work</h5></a>
+    <a href="../about.html" class="w3-bar-item w3-hide-small w3-right"><h5>About</h5></a>
+  </div>
+
+  <!-- Navbar on small screens -->
+  <div id="navSM" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-medium">
+    <a href="../about.html" class="w3-bar-item w3-button w3-padding-large">About</a>
+    <a href="../work.html" class="w3-bar-item w3-button w3-padding-large">Work</a>
+    <a href="../contact.html" class="w3-bar-item w3-button w3-padding-large">Contact</a>
+  </div>
+</div>
+
+
+
+<!-- Header -->
+<header class="w3-container w3-center w3-white projectDetail" style="width: 100vw; height: 480px;">
+  <div class="w3-auto">
+    <h1 class="w3-text-black">제주시 함덕항 어촌뉴딜300사업 지역역량강화사업</h1>
+    <div class="projectBrief">
+      <div class="brief1 w3-left-align">
+        <h3 class="w3-padding-8 w3-medium">시간 및 공간적 범위</h3>
+        <h6>위치 | 제주특별자치도 제주시 조천읍 함덕리 함덕항 일원</h6>
+        <h6>어항명 | 함덕항</h6>
+        <h6>사업기간 | 2019-2021</h6>
+      </div>
+      <div class="brief2 w3-left-align">
+        <h3 class="w3-padding-8 w3-medium">내용적 범위</h3>
+        <h6>교육 진행 및 견학</h6>
+        <h6>홍보·마켓팅 전략 및 방안 수립 </h6>
+        <h6>지역 맞춤형 특화 컨설팅</h6>
+      </div>
+      <div class="brief3 w3-left-align">
+        <h3 class="w3-padding-8 w3-medium">발주처</h3>
+        <h6>한국어촌어항공단</h6>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- First Grid -->
+<section id="grid1-3" class="grid1-3 w3-text-black" style="width: 100%;">
+  <div class="w3-auto">
+    <h3 class="w3-medium w3-padding-16">함덕 홍보 엽서제작</h3>
+    <img src="../images/ham6.png">
+    <div class="p_contents" style="padding-top: 40px">
+      <img src="../images/ham7.png">
+      <img src="../images/ham7-1.png">
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="w3-black w3-center w3-container">  
+  <div class="w3-auto w3-left-align">
+    <div class="w3-col s12 m4 l2 footerLogo">
+      <a href="../index.html" class="logoimg"><img src="../images/logo.svg" alt="(주)에이치에스플랜"></a>
+    </div>
+
+    <div class="w3-col s6 m4 l3 kangwon">
+        <p class="location">강원본사</p>
+        <p>강원도 강릉시 연곡면 연주로 10 4층</p>
+        <p>033-661-8864 | 033-661-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s6 m4 l3 seoul">
+        <p class="location">서울사무실</p>
+        <p>서울시 서초구 신반포로 313, 고암빌딩 4층</p>
+        <p>02-582-8862 | 02-582-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s12 m8 l4 footerNav">
+      <div class="w3-bar">
+        <a href="../about.html" class="w3-bar-item w3-medium">About</a>
+        <a href="../work.html" class="w3-bar-item w3-medium">Work</a>
+        <a href="../contact.html" class="w3-bar-item w3-medium">Contact</a>
+      </div>
+      <p class="w3-small">Copyright ⓒ HSPLAN. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>

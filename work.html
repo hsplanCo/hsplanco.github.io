@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>(주)에이치에스플랜(HSPLAN) - 지역재생 전문기업, 지역개발 및 도시재생, 브랜딩, 지역역량강화</title>
+<meta charset="UTF-8">
+<meta name="keywords" content = "지역개발, 지역역량강화, 브랜딩, 기본계획, 예비계획, 어촌뉴딜300사업">
+<meta name="description" content = "(주)에이치에스플랜은 지역재생 전문기업으로서 기본계획 마스터플랜 수립, 예비계획, 지역역량강화, 브랜드 디자인 프로젝트등을 진행합니다.">
+<meta name="publisher" content = "HSPLAN">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="w3.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@200;300;400;500;600&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,500;1,600&family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,500;0,8..144,600;1,8..144,400;1,8..144,500;1,8..144,600&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+<style>
+h2 {font-weight: 800}
+h3 {letter-spacing: 1px; font-family: "Poppins", sans-serif; font-weight: 600}
+h1, .w3-bar, a, button, h5{font-family: "Work Sans", sans-serif; font-weight: 400}
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 200,
+  'GRAD' 300,
+  'opsz' 48;
+
+  font-size: 50px;
+}
+
+.w3-top .material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 300,
+  'opsz' 48;
+}
+
+</style>
+<script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+<script type="text/javascript">
+$(document).ready(function(){
+
+  $("#arrow").click(function() {
+
+    $('html, body').animate({
+        scrollTop: $("#grid1").offset().top
+    }, 0);
+  });
+});
+
+$(document).ready(function(){
+  $( ".discover" ).click(function() {
+    var x = $(window).scrollTop();
+     $('html, body').animate({ scrollTop: x + $(window).height() }) 
+  });
+
+});
+
+window.onscroll = function() {navFunction()};
+const navitemColor = [0, 0];
+
+function navFunction() {
+
+  if (document.body.scrollTop > 360|| document.documentElement.scrollTop > 360) {
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgb(255, 255, 255, 1)"
+    document.getElementById("logoimg").style.filter = "none"
+    document.getElementsByClassName("menu")[0].style.color = "black"
+
+    for (i = 0; i < 4; i++) {
+      document.getElementsByClassName("navitem")[i].style.color = "rgb(0, 0, 0)"
+    }
+
+  } else {
+
+
+    document.getElementsByClassName("w3-top")[0].style.backgroundColor = "rgba(0, 0, 0, 0)"
+    document.getElementById("logoimg").style.filter = "brightness(0) invert(1)"
+    document.getElementsByClassName("menu")[0].style.color = "white"
+
+    for (i = 0; i < 4; i++) {
+      document.getElementsByClassName("navitem")[i].style.color = "rgb(255, 255, 255)"
+    }
+
+  }
+}
+
+
+function myFunction() {
+  var x = document.getElementById("navSM");
+
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+  const bg = document.querySelector("div.w3-top > div");
+  const logoimg = bg.childNodes.item(3).querySelector("img");
+  bg.classList.toggle("makewhite");
+  logoimg.classList.toggle("logofilter");
+  bg.querySelector("a").classList.toggle("w3-text-black");
+
+}
+
+</script>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-left-align w3-medium">
+    <a class="menu w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-large" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><span class="material-symbols-outlined" style="font-size: 24px;">menu</span></a>
+    <a href="index.html" class="w3-bar-item" title="main"><img id="logoimg" src="images/logo.svg" alt="(주)에이치에스플랜 로고"></a>
+    <a href="contact.html" class="w3-bar-item w3-hide-small navitem w3-right" title="contact"><h5>Contact</h5></a>
+    <a href="work.html" class="w3-bar-item w3-hide-small navitem w3-right" title="work"><h5>Work</h5></a>
+    <a href="about.html" class="w3-bar-item w3-hide-small navitem w3-right" title="about"><h5>About</h5></a>
+  </div>
+
+  <!-- Navbar on small screens -->
+  <div id="navSM" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-medium">
+
+    <a href="about.html" class="w3-bar-item w3-button w3-padding-large">About</a>
+    <a href="work.html" class="w3-bar-item w3-button w3-padding-large">Work</a>
+    <a href="contact.html" class="w3-bar-item w3-button w3-padding-large">Contact</a>
+  </div>
+</div>
+
+
+<!-- Header  -->
+<header class="w3-center work" style="width: 100vw; height: 400px;">
+  <video class="background_v" autoplay muted loop style="width:100vw; height: 400px;">
+        <source src="images/clip01.mp4" type="video/mp4">
+  </video>
+  <div class="w3-auto">
+    <div class="w3-col m9, l8">
+      <h1 class="w3-text-white">Bring our ideas to life</h1>
+    </div>
+  </div>
+</header>
+
+<!-- First Grid -->
+<section id="grid1-2" class="grid1-2 w3-text-black" style="padding-top: 120px; padding-bottom: 0px; padding-right: 0; background-color: #FFF;">
+  <div class="w3-auto projectGallery">
+    <div class="tab">
+      <a onclick="image_filter(allworks)"><h3 class="tabitem w3-medium">All</h3></a>
+      <a onclick="image_filter(plan)"><h3 class="tabitem w3-medium">Planning</h3></a>
+      <a onclick="image_filter(brand)"><h3 class="tabitem w3-medium">Branding</h3></a>
+      <a onclick="image_filter(consult)"><h3 class="tabitem w3-medium">Consulting</h3></a>
+    </div>
+    
+    <div class="project">
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/as_plan.html';">
+        <img src="images/as1.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">안산시 선감․탄도․흘곶 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works brand" onclick="window.location.href='projects/nr_brand.html';">
+        <img src="images/nr1.jpg">
+        <div class="overlay">
+          <h4 class="overlay_txt">장흥군 노력항 브랜드 개발</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/yj_plan.html';">
+        <img src="images/yj0.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">강릉시 영진항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/gwd_plan.html';">
+        <img src="images/gwd0.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">서산시 간월도항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/os_plan.html';">
+        <img src="images/os0.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">홍성군 어사항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works brand" onclick="window.location.href='projects/yj_brand.html';">
+        <img src="images/yj8.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">강릉시 영진항 브랜드 개발</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/mgp_plan.html';">
+        <img src="images/mgp0.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">태안군 마검포항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2021-2023</p>
+        </div>
+      </div>
+
+      <div class="image-fill works brand" onclick="window.location.href='projects/th_brand.html';">
+        <img src="images/th9.jpg">
+        <div class="overlay">
+          <h4 class="overlay_txt">서귀포 태흥2리 옥돔역 브랜드 개발</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/sld_plan.html';">
+        <img src="images/sld1.jpg">
+        <div class="overlay">
+          <h4 class="overlay_txt">창원시 실리도항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2021-2023</p>
+        </div>
+      </div>
+
+      <div class="image-fill works consult" onclick="window.location.href='projects/ss_consult.html';">
+        <img src="images/ss2.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">서천군 송석항 어촌뉴딜300사업 지역역량강화사업</h4>
+          <p class="overlay_txt">2022</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/hd_plan.html';">
+        <img src="images/hd0.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">보령시 호도항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2021</p>
+        </div>
+      </div>
+
+      <div class="image-fill works consult" onclick="window.location.href='projects/ham_consult.html';">
+        <img src="images/ham2.jpg">
+        <div class="overlay">
+          <h4 class="overlay_txt">제주시 함덕항 어촌뉴딜300사업 지역역량강화사업</h4>
+          <p class="overlay_txt">2020-2021</p>
+        </div>
+      </div>
+
+      <div class="image-fill works consult" onclick="window.location.href='projects/byd_consult.html';">
+        <img src="images/byd0.jpg">
+        <div class="overlay">
+          <h4 class="overlay_txt">제주시 비양도항 어촌뉴딜300사업 지역역량강화사업</h4>
+          <p class="overlay_txt">2020-2021</p>
+        </div>
+      </div>
+
+      <div class="image-fill works plan" onclick="window.location.href='projects/th_plan.html';">
+        <img src="images/th4.png">
+        <div class="overlay">
+          <h4 class="overlay_txt">서귀포시 태흥2리항 어촌뉴딜사업 기본계획</h4>
+          <p class="overlay_txt">2021</p>
+        </div>
+        </div>
+      </div>
+
+  </div>
+
+    
+  </div>
+  
+</section>
+
+<!-- Footer -->
+<footer class="w3-black w3-center w3-container">  
+  <div class="w3-auto w3-left-align">
+    <div class="w3-col s12 m4 l2 footerLogo">
+      <a href="index.html" class="logoimg"><img src="images/logo.svg" alt="(주)에이치에스플랜"></a>
+    </div>
+
+    <div class="w3-col s6 m4 l3 kangwon">
+        <p class="location">강원본사</p>
+        <p>강원도 강릉시 연곡면 연주로 10 4층</p>
+        <p>033-661-8864 | 033-661-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s6 m4 l3 seoul">
+        <p class="location">서울사무실</p>
+        <p>서울시 서초구 신반포로 313, 고암빌딩 4층</p>
+        <p>02-582-8862 | 02-582-8863</p>
+        <p>human-space@naver.com</p>
+    </div>
+
+    <div class="w3-col s12 m8 l4 footerNav">
+      <div class="w3-bar">
+        <a href="about.html" class="w3-bar-item w3-medium">About</a>
+        <a href="work.html" class="w3-bar-item w3-medium">Work</a>
+        <a href="contact.html" class="w3-bar-item w3-medium">Contact</a>
+      </div>
+      <p class="w3-small">Copyright ⓒ HSPLAN. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const tabi = document.getElementsByClassName("tabitem");
+const allworks = document.querySelectorAll(".plan, .brand, .consult");
+const plan = document.querySelectorAll(".plan");
+const brand = document.querySelectorAll(".brand");
+const consult = document.querySelectorAll(".consult");
+const group = [allworks, plan, brand, consult];
+
+
+
+function image_filter(name) {
+  const call = group.indexOf(name);
+
+  for (let i = 0; i < group.length; i++) {
+    if (i == call) {
+      tabi[i].style.borderBottom = "solid 2px #000";
+    } else {
+      tabi[i].style.borderBottom = "none";
+    }
+  }
+  
+
+  for (i = 0; i < name.length; i++) {
+    name[i].style.display = "block"
+  }
+  
+  if (name !== allworks) {
+    const wgroup = group.slice(1);
+    const place = wgroup.indexOf(name); 
+    wgroup.splice(place, 1); 
+
+    for (i = 0; i < wgroup[0].length; i++) {
+      wgroup[0][i].style.display = "none"
+    }
+
+    for (i = 0; i < wgroup[1].length; i++) {
+      wgroup[1][i].style.display = "none"
+    }
+  }
+
+}
+
+// Used to toggle the menu on small screens when clicking on the menu button
+
+</script>
+
+</body>
+</html>
